@@ -47,7 +47,7 @@ Stable Windows x64 release.
 
 - **F1:** Arm (when enabled)
 - **Esc:** Request immediate cancellation
-- **F2:** Stop immediately
+- **F2:** Request immediate cancellation
 
 ## Requirements
 
